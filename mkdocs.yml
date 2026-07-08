@@ -1,0 +1,320 @@
+# site_name: "Python Developer Handbook"
+# site_author: "Marwa Abubaker"
+# site_url: "https://5marvv.github.io/Python/"
+# site_description: "A comprehensive guide to Python development."
+
+# repo_name: "5marvv/Python Developer Handbook"
+# repo_url: "https://github.com/5marvv/Python"
+
+# theme:
+#   name: material
+#   palette:
+#     - media: "(prefers-color-scheme: light)"
+#       scheme: default
+#       primary: white
+#       accent: grey
+#       toggle:
+#         icon: material/brightness-7
+#         name: Switch to dark mode
+#     - media: "(prefers-color-scheme: dark)"
+#       scheme: slate
+#       primary: black
+#       accent: grey
+#       toggle:
+#         icon: material/brightness-4
+#         name: Switch to light mode
+#   features:
+#     - navigation.expand
+#     - content.code.copy
+#     - navigation.top
+#     - search.suggest
+#     - search.highlight
+#     - search.share
+
+# docs_dir: "docs"
+
+# plugins:
+#   - search
+#   - i18n:
+#       languages:
+#         - locale: en
+#           name: English
+#           build: true
+#           default: true
+#         - locale: Python/de
+#           name: German
+#           build: true
+#           site_name: "Python Entwickler Handbuch"
+#           nav_translations:
+#             Welcome: "Willkommen"
+#             Getting Started: "Erste Schritte"
+#             Environment Setup: "Umgebung einrichten"
+#             Python Fundamentals: "Python-Grundlagen"
+#             Data Types: "Datentypen"
+#             Math Operations & Functions: "Mathematische Operationen & Funktionen"
+#             Variables: "Variablen"
+#             Strings & Indexing: "Strings & Indizierung"
+#             Boolean Type: "Booleascher Typ"
+#             None Type & Others: "None-Typ & Andere"
+#             Data Structures: "Datenstrukturen"
+#             Lists: "Listen"
+#             Tuples: "Tuples (Tupel)"
+#             Dictionaries: "Dictionaries (Wörterbücher)"
+#             Sets: "Sets (Mengen)"
+#             Programming Foundations: "Programmiergrundlagen"
+#             Control Flow & Logic: "Kontrollfluss & Logik"
+#             Conditional Logic: "Bedingte Logik"
+#             Loops: "Schleifen"
+#             Functions: "Funktionen"
+#             Scope & Keywords: "Gültigkeitsbereich & Schlüsselwörter"
+#             Object-Oriented Programming: "Objektorientierte Programmierung"
+#             Functional Programming: "Funktionale Programmierung"
+#             Intermediate Python Topics: "Fortgeschrittene Python-Themen"
+#             Decorators: "Dekoratoren"
+#             Generators: "Generatoren"
+#             Modules & Packages: "Module & Pakete"
+#             Development Tools: "Entwicklungswerkzeuge"
+#             Error Handling: "Fehlerbehandlung"
+#             Debugging: "Fehlerbehebung (Debugging)"
+#             File I/O: "Datei-Ein-/Ausgabe (I/O)"
+#             Regular Expressions: "Reguläre Ausdrücke"
+#             Testing: "Testing"
+#             Technical Architecture: "Technische Architektur"
+#             Technical Directory: "Technisches Verzeichnis"
+#             Core Utility Mapping: "Kern-Utility-Mapping"
+#             Web Development & APIs: "Webentwicklung & APIs"
+#             Web Scraping Pipelines: "Web-Scraping-Pipelines"
+#             Image Processing: "Bildverarbeitung"
+#             Document Automation: "Dokumentenautomatisierung"
+#             UI & Testing Automation: "UI- & Testautomatisierung"
+#             Data Science & ML: "Data Science & Machine Learning"
+#             Bots & Scripting Engines: "Bots & Scripting-Engines"
+#             Careers & Portfolio: "Karriere & Portfolio"
+#             Careers: "Karriere"
+#             Portfolio: "Portfolio"
+#             Interviews: "Interviews"
+#             Exercises & Cheat Sheets: "Übungen & Spickzettel"
+#             Exercises: "Übungen"
+#             Cheat Sheets: "Spickzettel"
+#             Quirks & Tricks: "Eigenheiten & Tricks"
+#             Mini Projects: "Mini Projekte"
+
+# # extra:
+# #   alternate:
+# #     - name: English
+# #       link: /Python/
+# #       lang: en
+# #     - name: Deutsch
+# #       link: /Python/de/
+# #       lang: de
+
+# nav:
+#   - Welcome: "index.md"
+#   - Getting Started:
+#       - Environment Setup: "setup.md"
+#   - Python Fundamentals:
+#       - Data Types:
+#           - Math Operations & Functions: "math.md"
+#           - Variables: "variables.md"
+#           - Strings & Indexing: "strings.md"
+#           - Boolean Type: "boolean.md"
+#           - None Type & Others: "none.md"
+#       - Data Structures:
+#           - Lists: "lists.md"
+#           - Tuples: "tuples.md"
+#           - Dictionaries: "dictionary.md"
+#           - Sets: "sets.md"
+#   - Programming Foundations:
+#       - Control Flow & Logic:
+#           - Conditional Logic: "conditional.md"
+#           - Loops: "loops.md"
+#           - Functions: "functions.md"
+#           - Scope & Keywords: "scope.md"
+#       - Object-Oriented Programming: "oop.md"
+#       - Functional Programming: "functional.md"
+#   - Intermediate Python Topics:
+#       - Decorators: "decorators.md"
+#       - Generators: "generators.md"
+#   - Modules & Packages: "modules.md"
+#   - Development Tools:
+#       - Error Handling: "error_handling.md"
+#       - Debugging: "debugging.md"
+#       - File I/O: "file_io.md"
+#       - Regular Expressions: "regex.md"
+#       - Testing: "testing.md"
+#   - Technical Architecture:
+#       - Technical Directory: "Technical_Architecture.md"
+#       - Core Utility Mapping: "Module_Directory.md"
+#       - Web Development & APIs: "Web_Development.md"
+#       - Web Scraping Pipelines: "Data_Scraping.md"
+#       - Image Processing: "Image_Processing.md"
+#       - Document Automation: "File_Processing.md"
+#       - UI & Testing Automation: "UI_Automation.md"
+#       - Data Science & ML: "Machine_Learning.md"
+#       - Bots & Scripting Engines: "Scripting_Bots.md"
+#   - Careers & Portfolio:
+#       - Careers: "career.md"
+#       - Portfolio: "portfolio.md"
+#       - Interviews: "interviews.md"
+#   - Exercises & Cheat Sheets:
+#       - Exercises: "exercise.md"
+#       - Cheat Sheets: "cheatsheet.md"
+#       - Quirks & Tricks: "tricks.md"
+#       - Mini Projects: "miniprojects.md"
+
+site_name: "Python Developer Handbook"
+site_author: "Marwa Abubaker"
+site_url: "https://5marvv.github.io/Python/"
+site_description: "A comprehensive guide to Python development."
+
+repo_name: "5marvv/Python Developer Handbook"
+repo_url: "https://github.com/5marvv/Python"
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: grey
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: grey
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.expand
+    - content.code.copy
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - search.share
+
+docs_dir: "docs"
+
+plugins:
+  - search
+  - i18n:
+      default_language: en
+      material_alternate: true
+      languages:
+        - locale: en
+          name: English
+          build: true
+          default: true
+        - locale: de
+          name: German
+          build: true
+          site_name: "Python Entwickler Handbuch"
+          nav_translations:
+            Welcome: "Willkommen"
+            Getting Started: "Erste Schritte"
+            Environment Setup: "Umgebung einrichten"
+            Python Fundamentals: "Python-Grundlagen"
+            Data Types: "Datentypen"
+            Math Operations & Functions: "Mathematische Operationen & Funktionen"
+            Variables: "Variablen"
+            Strings & Indexing: "Strings & Indizierung"
+            Boolean Type: "Booleascher Typ"
+            None Type & Others: "None-Typ & Andere"
+            Data Structures: "Datenstrukturen"
+            Lists: "Listen"
+            Tuples: "Tuples (Tupel)"
+            Dictionaries: "Dictionaries (Wörterbücher)"
+            Sets: "Sets (Mengen)"
+            Programming Foundations: "Programmiergrundlagen"
+            Control Flow & Logic: "Kontrollfluss & Logik"
+            Conditional Logic: "Bedingte Logik"
+            Loops: "Schleifen"
+            Functions: "Funktionen"
+            Scope & Keywords: "Gültigkeitsbereich & Schlüsselwörter"
+            Object-Oriented Programming: "Objektorientierte Programmierung"
+            Functional Programming: "Funktionale Programmierung"
+            Intermediate Python Topics: "Fortgeschrittene Python-Themen"
+            Decorators: "Dekoratoren"
+            Generators: "Generatoren"
+            Modules & Packages: "Module & Pakete"
+            Development Tools: "Entwicklungswerkzeuge"
+            Error Handling: "Fehlerbehandlung"
+            Debugging: "Fehlerbehebung (Debugging)"
+            File I/O: "Datei-Ein-/Ausgabe (I/O)"
+            Regular Expressions: "Reguläre Ausdrücke"
+            Testing: "Testing"
+            Technical Architecture: "Technische Architektur"
+            Technical Directory: "Technisches Verzeichnis"
+            Core Utility Mapping: "Kern-Utility-Mapping"
+            Web Development & APIs: "Webentwicklung & APIs"
+            Web Scraping Pipelines: "Web-Scraping-Pipelines"
+            Image Processing: "Bildverarbeitung"
+            Document Automation: "Dokumentenautomatisierung"
+            UI & Testing Automation: "UI- & Testautomatisierung"
+            Data Science & ML: "Data Science & Machine Learning"
+            Bots & Scripting Engines: "Bots & Scripting-Engines"
+            Careers & Portfolio: "Karriere & Portfolio"
+            Careers: "Karriere"
+            Portfolio: "Portfolio"
+            Interviews: "Interviews"
+            Exercises & Cheat Sheets: "Übungen & Spickzettel"
+            Exercises: "Übungen"
+            Cheat Sheets: "Spickzettel"
+            Quirks & Tricks: "Eigenheiten & Tricks"
+            Mini Projects: "Mini Projekte"
+
+nav:
+  - Welcome: "index.md"
+  - Getting Started:
+      - Environment Setup: "setup.md"
+  - Python Fundamentals:
+      - Data Types:
+          - Math Operations & Functions: "math.md"
+          - Variables: "variables.md"
+          - Strings & Indexing: "strings.md"
+          - Boolean Type: "boolean.md"
+          - None Type & Others: "none.md"
+      - Data Structures:
+          - Lists: "lists.md"
+          - Tuples: "tuples.md"
+          - Dictionaries: "dictionary.md"
+          - Sets: "sets.md"
+  - Programming Foundations:
+      - Control Flow & Logic:
+          - Conditional Logic: "conditional.md"
+          - Loops: "loops.md"
+          - Functions: "functions.md"
+          - Scope & Keywords: "scope.md"
+      - Object-Oriented Programming: "oop.md"
+      - Functional Programming: "functional.md"
+  - Intermediate Python Topics:
+      - Decorators: "decorators.md"
+      - Generators: "generators.md"
+  - Modules & Packages: "modules.md"
+  - Development Tools:
+      - Error Handling: "error_handling.md"
+      - Debugging: "debugging.md"
+      - File I/O: "file_io.md"
+      - Regular Expressions: "regex.md"
+      - Testing: "testing.md"
+  - Technical Architecture:
+      - Technical Directory: "Technical_Architecture.md"
+      - Core Utility Mapping: "Module_Directory.md"
+      - Web Development & APIs: "Web_Development.md"
+      - Web Scraping Pipelines: "Data_Scraping.md"
+      - Image Processing: "Image_Processing.md"
+      - Document Automation: "File_Processing.md"
+      - UI & Testing Automation: "UI_Automation.md"
+      - Data Science & ML: "Machine_Learning.md"
+      - Bots & Scripting Engines: "Scripting_Bots.md"
+  - Careers & Portfolio:
+      - Careers: "career.md"
+      - Portfolio: "portfolio.md"
+      - Interviews: "interviews.md"
+  - Exercises & Cheat Sheets:
+      - Exercises: "exercise.md"
+      - Cheat Sheets: "cheatsheet.md"
+      - Quirks & Tricks: "tricks.md"
+      - Mini Projects: "miniprojects.md"
