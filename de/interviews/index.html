@@ -1,0 +1,2832 @@
+
+<!doctype html>
+<html lang="de" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A comprehensive guide to Python development.">
+      
+      
+        <meta name="author" content="Marwa Abubaker">
+      
+      
+        <link rel="canonical" href="https://5marvv.github.io/Python/de/interviews/">
+      
+      
+        <link rel="prev" href="../portfolio/">
+      
+      
+        <link rel="next" href="../exercise/">
+      
+      
+        
+          <link rel="alternate" href="../../interviews/" hreflang="en">
+        
+          <link rel="alternate" href="./" hreflang="de">
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Interviews - Python Entwickler Handbuch</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="white" data-md-color-accent="grey">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#master-blueprint-fur-technische-interviews-mit-mehreren-rollen" class="md-skip">
+          Zum Inhalt
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Kopfzeile">
+    <a href="../" title="Python Entwickler Handbuch" class="md-header__button md-logo" aria-label="Python Entwickler Handbuch" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Python Entwickler Handbuch
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Interviews
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="white" data-md-color-accent="grey"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="grey"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Sprache wechseln">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../interviews/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="de" class="md-select__link">
+              German
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Suche" placeholder="Suche" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Suche">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Teilen" aria-label="Teilen" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Zurücksetzen" aria-label="Zurücksetzen" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Suche wird initialisiert
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/5marvv/Python" title="Zum Repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    5marvv/Python Developer Handbook
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../" title="Python Entwickler Handbuch" class="md-nav__button md-logo" aria-label="Python Entwickler Handbuch" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Python Entwickler Handbuch
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/5marvv/Python" title="Zum Repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    5marvv/Python Developer Handbook
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Willkommen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Erste Schritte
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Erste Schritte
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Umgebung einrichten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python-Grundlagen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Python-Grundlagen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Datentypen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Datentypen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../math/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mathematische Operationen & Funktionen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../variables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variablen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../strings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Strings & Indizierung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../boolean/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Booleascher Typ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../none/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    None-Typ & Andere
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Datenstrukturen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Datenstrukturen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lists/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Listen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tuples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tuples (Tupel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dictionary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dictionaries (Wörterbücher)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sets (Mengen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programmiergrundlagen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programmiergrundlagen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kontrollfluss & Logik
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kontrollfluss & Logik
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conditional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bedingte Logik
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../loops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schleifen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funktionen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../scope/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gültigkeitsbereich & Schlüsselwörter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../oop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Objektorientierte Programmierung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funktionale Programmierung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fortgeschrittene Python-Themen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Fortgeschrittene Python-Themen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decorators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dekoratoren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../generators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generatoren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module & Pakete
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entwicklungswerkzeuge
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Entwicklungswerkzeuge
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../error_handling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fehlerbehandlung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../debugging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fehlerbehebung (Debugging)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../file_io/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Datei-Ein-/Ausgabe (I/O)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../regex/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reguläre Ausdrücke
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technische Architektur
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Technische Architektur
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Technical_Architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technisches Verzeichnis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Module_Directory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kern-Utility-Mapping
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Web_Development/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Webentwicklung & APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Data_Scraping/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Web-Scraping-Pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Image_Processing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bildverarbeitung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../File_Processing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dokumentenautomatisierung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UI_Automation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UI- & Testautomatisierung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Machine_Learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science & Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Scripting_Bots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bots & Scripting-Engines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Karriere & Portfolio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Karriere & Portfolio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../career/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Karriere
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../portfolio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Portfolio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interviews
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interviews
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#track-1-softwareentwickler-python-entwickler-und-backend-entwickler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Track 1: Softwareentwickler, Python-Entwickler und Backend-Entwickler
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Track 1: Softwareentwickler, Python-Entwickler und Backend-Entwickler">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kernfokus-des-interviews" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kernfokus des Interviews
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#die-haufigsten-fragen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Die häufigsten Fragen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#model-response-blueprint-gil-parallelitat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Model Response Blueprint (GIL &amp; Parallelität)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#so-meistern-sie-diesen-track" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        So meistern Sie diesen Track
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#track-2-datenanalyst-und-forschungsanalyst" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Track 2: Datenanalyst und Forschungsanalyst
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Track 2: Datenanalyst und Forschungsanalyst">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kernfokus-des-interviews_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kernfokus des Interviews
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#die-haufigsten-fragen_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Die häufigsten Fragen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#model-response-blueprint-data-imputation-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Model Response Blueprint (Data Imputation Pipeline)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#so-meistern-sie-diesen-track_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        So meistern Sie diesen Track
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#track-3-datenwissenschaftler-und-ingenieur-fur-maschinelles-lernen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Track 3: Datenwissenschaftler und Ingenieur für maschinelles Lernen
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Track 3: Datenwissenschaftler und Ingenieur für maschinelles Lernen">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kernfokus-des-interviews_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kernfokus des Interviews
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#die-haufigsten-fragen_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Die häufigsten Fragen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modellantwort-blaupause-kompromiss-zwischen-prazision-und-ruckruf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modellantwort-Blaupause (Kompromiss zwischen Präzision und Rückruf)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#so-meistern-sie-diesen-track_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        So meistern Sie diesen Track
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#track-4-test-qualitatssicherungs-und-automatisierungsingenieur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Track 4: Test-, Qualitätssicherungs- und Automatisierungsingenieur
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Track 4: Test-, Qualitätssicherungs- und Automatisierungsingenieur">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kernfokus-des-interviews_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kernfokus des Interviews
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#die-haufigsten-fragen_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Die häufigsten Fragen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modellantwort-blueprint-asynchrone-wartekontrollen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modellantwort-Blueprint (asynchrone Wartekontrollen)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#so-meistern-sie-diesen-track_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        So meistern Sie diesen Track
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#universelle-tipps-um-jedes-python-gesteuerte-interview-zu-meistern" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Universelle Tipps, um jedes Python-gesteuerte Interview zu meistern
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Übungen & Spickzettel
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Übungen & Spickzettel
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../exercise/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Übungen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cheatsheet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spickzettel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tricks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eigenheiten & Tricks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../miniprojects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mini Projekte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#track-1-softwareentwickler-python-entwickler-und-backend-entwickler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Track 1: Softwareentwickler, Python-Entwickler und Backend-Entwickler
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Track 1: Softwareentwickler, Python-Entwickler und Backend-Entwickler">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kernfokus-des-interviews" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kernfokus des Interviews
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#die-haufigsten-fragen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Die häufigsten Fragen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#model-response-blueprint-gil-parallelitat" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Model Response Blueprint (GIL &amp; Parallelität)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#so-meistern-sie-diesen-track" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        So meistern Sie diesen Track
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#track-2-datenanalyst-und-forschungsanalyst" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Track 2: Datenanalyst und Forschungsanalyst
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Track 2: Datenanalyst und Forschungsanalyst">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kernfokus-des-interviews_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kernfokus des Interviews
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#die-haufigsten-fragen_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Die häufigsten Fragen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#model-response-blueprint-data-imputation-pipeline" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Model Response Blueprint (Data Imputation Pipeline)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#so-meistern-sie-diesen-track_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        So meistern Sie diesen Track
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#track-3-datenwissenschaftler-und-ingenieur-fur-maschinelles-lernen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Track 3: Datenwissenschaftler und Ingenieur für maschinelles Lernen
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Track 3: Datenwissenschaftler und Ingenieur für maschinelles Lernen">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kernfokus-des-interviews_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kernfokus des Interviews
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#die-haufigsten-fragen_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Die häufigsten Fragen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modellantwort-blaupause-kompromiss-zwischen-prazision-und-ruckruf" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modellantwort-Blaupause (Kompromiss zwischen Präzision und Rückruf)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#so-meistern-sie-diesen-track_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        So meistern Sie diesen Track
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#track-4-test-qualitatssicherungs-und-automatisierungsingenieur" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Track 4: Test-, Qualitätssicherungs- und Automatisierungsingenieur
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Track 4: Test-, Qualitätssicherungs- und Automatisierungsingenieur">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#kernfokus-des-interviews_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Kernfokus des Interviews
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#die-haufigsten-fragen_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Die häufigsten Fragen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modellantwort-blueprint-asynchrone-wartekontrollen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Modellantwort-Blueprint (asynchrone Wartekontrollen)
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#so-meistern-sie-diesen-track_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        So meistern Sie diesen Track
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#universelle-tipps-um-jedes-python-gesteuerte-interview-zu-meistern" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Universelle Tipps, um jedes Python-gesteuerte Interview zu meistern
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="master-blueprint-fur-technische-interviews-mit-mehreren-rollen">Master-Blueprint für technische Interviews mit mehreren Rollen</h1>
+<p>Dieses Verzeichnis schlüsselt die spezifischen Interview-Tracks, technischen Kernfragen und strategischen Antwortpläne für jeden wichtigen Branchenpfad auf, der von Python unterstützt wird.</p>
+<hr />
+<h2 id="track-1-softwareentwickler-python-entwickler-und-backend-entwickler">Track 1: Softwareentwickler, Python-Entwickler und Backend-Entwickler</h2>
+<h3 id="kernfokus-des-interviews">Kernfokus des Interviews</h3>
+<p>Interviewer in diesem Bereich suchen nach soliden Software-Engineering-Grundlagen. Sie bewerten Ihre Beherrschung der <strong>Systemarchitektur</strong>, <strong>API-Design</strong>, <strong>Datenpersistenz</strong>, <strong>Speicherverwaltung</strong> und <strong>Parallelität</strong>. Sie müssen nachweisen, dass Sie sauberen, vorhersehbaren und produktionssicheren Code schreiben können, der Leistung und Skalierbarkeit in Einklang bringt.</p>
+<h3 id="die-haufigsten-fragen">Die häufigsten Fragen</h3>
+<ul>
+<li><strong>„Wie wirkt sich Pythons Global Interpreter Lock (GIL) auf Multithread-Anwendungen aus und wie umgeht man es für CPU-gebundene Aufgaben?“</strong></li>
+<li><strong>„Wie entscheiden Sie sich bei der Architektur eines Backends mit hohem Durchsatz zwischen einem Mikro-Framework wie FastAPI und einem batteriebetriebenen Framework wie Django?“</strong></li>
+<li><strong>„Wie gehen Sie mit der Datenbankabfrageoptimierung (N+1-Abfrageproblem) in einer ORM-gesteuerten Anwendung um?“</strong></li>
+</ul>
+<h3 id="model-response-blueprint-gil-parallelitat">Model Response Blueprint (GIL &amp; Parallelität)</h3>
+<ul>
+<li><strong>Ansatz:</strong> Erkennen Sie die Kernbeschränkung an, erläutern Sie die zugrunde liegende Speicherarchitektur und bieten Sie Umgehungsstrategien auf Produktionsniveau.</li>
+</ul>
+<blockquote>
+<p>„Die <strong>GIL</strong> ist ein Mutex, der verhindert, dass mehrere native Threads Python-Bytecodes gleichzeitig ausführen. Dies gewährleistet die Thread-Sicherheit in der Speicherverwaltung von Python (insbesondere die Referenzzählung), macht aber reines Multithreading für <strong>CPU-gebundene Aufgaben</strong> unwirksam, da jeweils nur ein Kern verwendet wird.</p>
+<p>Um die GIL für umfangreiche Datenverarbeitung oder CPU-gebundene Berechnungen zu umgehen, wechsle ich von Multithreading zu Multiprocessing über das integrierte <a href="https://docs.python.org/3/library/multiprocessing.html">Multiprocessing-Modul</a> oder Aufgabenwarteschlangen wie <a href="https://docs.celeryq.dev/">Celery</a>. Dadurch entstehen separate Betriebssystemprozesse, jeder mit seinem eigenen Python-Interpreter und Speicherarbeitsbereich, wodurch die GIL-Einschränkung vollständig umgangen wird. Umgekehrt nutze ich für <strong>E/A-gebundene Aufgaben</strong> (wie Web-Scraping oder Datenbankaufrufe) kooperatives Multitasking mit Pythons <a href="https://docs.python.org/3/library/asyncio.html">asyncio-Schleife</a> oder Standard-Threads, die die GIL natürlich freigeben, während sie auf Netzwerk-Sockets warten.“</p>
+</blockquote>
+<h3 id="so-meistern-sie-diesen-track">So meistern Sie diesen Track</h3>
+<ul>
+<li><strong>Master-Systemdesign:</strong> Studieren Sie nicht nur die Python-Syntax; Untersuchen Sie, wie sich Python in Caches (<a href="https://redis.io/docs/">Redis</a>), Nachrichtenbroker (<a href="https://www.rabbitmq.com/docs">RabbitMQ</a> / <a href="https://kafka.apache.org/documentation/">Apache Kafka</a>) und relationale Datenbanken (<a href="https://www.postgresql.org/docs/">PostgreSQL</a>) einklinkt.</li>
+<li><strong>Kennen Sie Ihre algorithmische Komplexität:</strong> Seien Sie auf Fragen zum Datenstrukturdesign (<strong>Big-O-Notation</strong>) vorbereitet, wie Sie die Suchgeschwindigkeiten zur Laufzeit von $O(N)$ bis $O(1)$ optimieren können.</li>
+</ul>
+<hr />
+<h2 id="track-2-datenanalyst-und-forschungsanalyst">Track 2: Datenanalyst und Forschungsanalyst</h2>
+<h3 id="kernfokus-des-interviews_1">Kernfokus des Interviews</h3>
+<p>In Analyse- und Forschungsfunktionen wird Python als Mechanismus zur Aufdeckung von Geschäftswerten, zur Validierung von Hypothesen und zur Analyse von Datentrends betrachtet. Interviewer priorisieren <strong>SQL-Kenntnisse</strong>, <strong>Datenimputation</strong> (Umgang mit fehlenden/verrauschten Daten), <strong>Explorative Datenanalyse (EDA)</strong> und <strong>Statistische Kommunikation</strong>.</p>
+<h3 id="die-haufigsten-fragen_1">Die häufigsten Fragen</h3>
+<ul>
+<li><strong>„Führen Sie mich durch Ihre Pipeline zum Umgang mit fehlenden Daten, Ausreißern und strukturellen Anomalien in einem ungereinigten Datensatz mithilfe von Pandas.“</strong></li>
+<li>** „Was sind SQL-Fensterfunktionen und wie würden Sie einen gleitenden Durchschnitt oder eine laufende Summe berechnen, ohne alle Daten in den lokalen Speicher zu ziehen?“**</li>
+<li><strong>„Wie wählen Sie zwischen einem explorativen Visualisierungstool wie Seaborn und einem interaktiven Dashboard-Tool wie Plotly oder Dash?“</strong></li>
+</ul>
+<h3 id="model-response-blueprint-data-imputation-pipeline">Model Response Blueprint (Data Imputation Pipeline)</h3>
+<ul>
+<li><strong>Ansatz:</strong> Zeigen Sie eine geordnete, analytische Denkweise, die nicht nur Datenwerte errät, sondern auch validiert, warum eine bestimmte Methode angewendet wird.</li>
+</ul>
+<blockquote>
+<p>„Bei der Aufnahme eines Rohdatensatzes über <a href="https://pandas.pydata.org/docs/">Pandas</a> folgt meine Imputationspipeline einer konservativen, strengen Reihenfolge, um die Einführung von Datenverzerrungen zu verhindern:
+1. <strong>Bewertung:</strong> Ich führe „df.isnull().sum()“ aus, um fehlende Verhältnisse pro Feature-Spalte zu berechnen.
+2. <strong>Kontextuelle Imputation:</strong> Wenn eine Spalte kategoriale Werte mit einer Drop-Rate von weniger als 5 % enthält, imputiere ich mit dem <em>Modus</em> oder einem Standard-Platzhalter-String-Wrapper „Unbekannt“. Bei numerischen Spalten mit Normalverteilungen wende ich den <em>Median</em> über „df['col'].fillna(df['col'].median())“ an, um sicherzustellen, dass Ausreißer die Metrik nicht verzerren.
+3. <strong>Löschen vs. Modellieren:</strong> Wenn einer Feature-Spalte mehr als 40 % ihrer Metriken fehlen und sie nicht kritisch ist, lösche ich die Spalte, um Dimensionsrauschen zu reduzieren. Für kritische Merkmale verwende ich anstelle eines einfachen Durchschnitts einen iterativen Imputer oder einen algorithmischen Ansatz wie KNN, um Werte basierend auf Zeilennähe zu schätzen.“</p>
+</blockquote>
+<h3 id="so-meistern-sie-diesen-track_1">So meistern Sie diesen Track</h3>
+<ul>
+<li><strong>Überbrückungscode zur Geschäftsstrategie:</strong> Beenden Sie Ihre Antwort niemals mit „Ich habe ein Diagramm erstellt.“* Erklären Sie, wie diese spezifische Metrik eine Produktentscheidung beeinflusst, die Benutzerkonvertierung erhöht oder einen Betrieb optimiert.</li>
+<li><strong>Seien Sie ein absoluter SQL-Experte:</strong> Interviews mit Datenanalysten beinhalten fast immer eine SQL-Runde mit Live-Codierung, die sich auf komplexe Verknüpfungen, Aggregation und Unterabfragen konzentriert, bevor sie sich überhaupt Ihre Python-Dateien ansehen.</li>
+</ul>
+<hr />
+<h2 id="track-3-datenwissenschaftler-und-ingenieur-fur-maschinelles-lernen">Track 3: Datenwissenschaftler und Ingenieur für maschinelles Lernen</h2>
+<h3 id="kernfokus-des-interviews_2">Kernfokus des Interviews</h3>
+<p>Dieser Studiengang verbindet fortgeschrittene Mathematik mit Produktionssoftware-Engineering. Interviewer filtern nach Kandidaten, die <strong>Statistische Lerntheorie</strong>, <strong>Feature Engineering Frameworks</strong>, <strong>Modellbewertungsmetriken</strong> und <strong>MLOps</strong> (Modellbereitstellung und Lebenszyklusüberwachung) verstehen.</p>
+<h3 id="die-haufigsten-fragen_2">Die häufigsten Fragen</h3>
+<ul>
+<li>** „Können Sie den mathematischen Unterschied zwischen Precision und Recall erklären und wie optimieren Sie das eine gegenüber dem anderen in einem Szenario mit hohen Einsätzen wie der Betrugserkennung?“**</li>
+<li>** „Was ist der Bias-Varianz-Kompromiss und wie wirken Regularisierungen wie L1 (Lasso) und L2 (Ridge) einer Überanpassung unter der Haube entgegen?“**</li>
+<li>** „Wie nimmt man eine trainierte Scikit-Learn-Modellbinärdatei und stellt sie in der Produktion bereit? Erklären Sie den Kompromiss zwischen Echtzeit-Inferenzendpunkten und Batch-Vorhersagearchitekturen.“**</li>
+</ul>
+<h3 id="modellantwort-blaupause-kompromiss-zwischen-prazision-und-ruckruf">Modellantwort-Blaupause (Kompromiss zwischen Präzision und Rückruf)</h3>
+<ul>
+<li><strong>Ansatz:</strong> Definieren Sie die Formeln klar, begründen Sie die Reaktion mit einem realen Szenario und geben Sie den geschäftlichen Kompromiss explizit an.</li>
+</ul>
+<blockquote>
+<p>„<strong>Präzision</strong> misst aus allen positiven Vorhersagen, wie viele tatsächlich richtig waren, während <strong>Recall</strong> aus allen tatsächlichen positiven Vorhersagen misst, wie viele unser Modell erfassen konnte. Mathematisch gesehen handelt es sich um inverse Filter.</p>
+<p>In einer Betrugserkennungs- oder medizinischen Diagnose-Pipeline priorisieren wir <strong>Rückrufe</strong>. Es ist sicherer, eine harmlose Transaktion für die menschliche Prüfung als falsch positiv zu kennzeichnen (was die Präzision verringert), als ein echtes betrügerisches Ereignis (ein falsch negativ) zu übersehen, was zu einem sofortigen Verlust führt. Um den Rückruf zu optimieren, senke ich den internen Entscheidungsklassifizierungsschwellenwert des Modells. Im Gegensatz dazu maximiere ich bei einer Benachrichtigungs-Engine oder einem Spam-Filter die <strong>Präzision</strong>, da wiederholte Fehlalarme die Benutzererfahrung erheblich beeinträchtigen.</p>
+</blockquote>
+<h3 id="so-meistern-sie-diesen-track_2">So meistern Sie diesen Track</h3>
+<ul>
+<li><strong>Entmystifizieren Sie die Black Box:</strong> Sagen Sie niemals: „Ich habe einfach XGBoost verwendet, weil es funktioniert.“* Erklären Sie die Verlustfunktionsminimierung, wie Baumensembles Parameter linear steigern und wie Sie Hyperparameterraster genau mit [GridSearchCV] konfiguriert haben (https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.GridSearchCV.html).</li>
+<li><strong>Kennen Sie die MLOps-Grundlagen:</strong> Heben Sie sich von generischen Bootcamp-Absolventen ab, indem Sie über die Überwachung von Datendrifts, die Containerisierung Ihres Modells über <a href="https://docs.docker.com/">Docker</a> und die saubere Serialisierung von Arrays mithilfe von <a href="https://joblib.readthedocs.io/">joblib</a> oder <a href="https://onnx.ai/onnx/intro/">ONNX</a> Gewichtungen sprechen.</li>
+</ul>
+<hr />
+<h2 id="track-4-test-qualitatssicherungs-und-automatisierungsingenieur">Track 4: Test-, Qualitätssicherungs- und Automatisierungsingenieur</h2>
+<h3 id="kernfokus-des-interviews_3">Kernfokus des Interviews</h3>
+<p>Der Schwerpunkt der Automatisierungstechnik liegt auf Systemausfallsicherheit, Skriptrobustheit und Entwicklungseffizienz. Interviewer beurteilen Ihr Wissen über <strong>Automatisierungsmuster</strong> (Seitenobjektmodell), <strong>Asynchrone Elementverarbeitung</strong>, <strong>CI/CD-Build-Integration</strong> und <strong>Flockige Testeliminierung</strong>.</p>
+<h3 id="die-haufigsten-fragen_3">Die häufigsten Fragen</h3>
+<ul>
+<li><strong>„Was ist das Page Object Model (POM) und wie verbessert es die Wartbarkeit des Codes in einer großen Unternehmenstestsuite?“</strong></li>
+<li><strong>„Wie verwalten Sie beim Schreiben von Browser-Automatisierungsskripts Race Conditions, die durch langsame Netzwerkanforderungen oder dynamische Elemente verursacht werden?“</strong></li>
+<li><strong>„Was ist der Unterschied zwischen Test-Driven Development (TDD) und Behavior-Driven Development (BDD) und wie konfiguriert man Frameworks wie Behave oder Pytest dafür?“</strong></li>
+</ul>
+<h3 id="modellantwort-blueprint-asynchrone-wartekontrollen">Modellantwort-Blueprint (asynchrone Wartekontrollen)</h3>
+<ul>
+<li><strong>Ansatz:</strong> Machen Sie auf schlechte Gewohnheiten (Hardcoding-Zeiten) aufmerksam und heben Sie moderne asynchrone Engineering-Praktiken hervor.</li>
+</ul>
+<blockquote>
+<p>„Um Race Conditions in Web-Automatisierungs-Frameworks wie <a href="https://www.selenium.dev/documentation/">Selenium</a> oder <a href="https://playwright.dev/python/docs/intro">Playwright</a> zu verhindern, verbiete ich strikt die Verwendung von fest codierten Ruheverzögerungen („time.sleep()“). Fest codierte Wartezeiten führen zu künstlicher Latenz, was dazu führt, dass Testläufe drastisch verlangsamt werden, aber dennoch anfällig für Unzulänglichkeiten bleiben, wenn eine Serverantwort hinterherhinkt willkürlich eingestelltes Fenster.</p>
+<p>Stattdessen implementieren ich <strong>Explicit Waits</strong> über „WebDriverWait“ gepaart mit „expected_conditions“. Dadurch wird ein nicht blockierendes asynchrones Abfragemuster eingerichtet, das das Browser-DOM regelmäßig überprüft, bis ein Zielknoten eine bestimmte Statusvalidierungsanforderung erfüllt (z. B. „element_to_be_clickable“). Das Skript fährt in der Mikrosekunde fort, die die Komponente rendert, und maximiert so die Ausführungseffizienz bei gleichzeitiger Wahrung der strukturellen Stabilität.“</p>
+</blockquote>
+<h3 id="so-meistern-sie-diesen-track_3">So meistern Sie diesen Track</h3>
+<ul>
+<li><strong>Demonstrieren Sie die Tiefe der Softwarearchitektur:</strong> Behandeln Sie Automatisierungsskripte mit genau dem gleichen technischen Respekt wie Produktionsquellcode. Sprechen Sie über Abstraktionsmuster, die Parametrisierung von Testkonfigurationsarrays über „pytest.fixture“ mit <a href="https://docs.pytest.org/">pytest</a> und die Vermeidung globaler Zustandsmutationen.</li>
+<li><strong>CI/CD-Systemausrichtung hervorheben:</strong> Erklären Sie, wie Ihre Skripte Exit-Codes analysieren und automatisch bei Code-Check-Ins mithilfe von Git-Hooks oder Cloud-Orchestrierungsplattformen wie <a href="https://docs.github.com/en/actions">GitHub Actions</a> und <a href="https://www.jenkins.io/doc/">Jenkins</a> ausgeführt werden.</li>
+</ul>
+<hr />
+<h2 id="universelle-tipps-um-jedes-python-gesteuerte-interview-zu-meistern">Universelle Tipps, um jedes Python-gesteuerte Interview zu meistern</h2>
+<p>Unabhängig von der konkreten Position, die Sie anstreben, werden Sie durch die Anwendung dieser grundlegenden technischen Präsentationsmuster in den Augen von Ingenieurmanagern wie eine Elite aussehen:</p>
+<ol>
+<li><strong>Vermeiden Sie hartcodierte Variablen:</strong> Ganz gleich, ob Sie ein Backend-Mock, ein Automatisierungsskript oder eine Datenanalyse-Pipeline schreiben, erwähnen Sie immer, dass Sie Konfigurationsziele und geheime API-Anmeldeinformationen mithilfe von <a href="https://github.com/thefuzzlab/python-dotenv">python-dotenv</a> in externe Umgebungsframeworks abstrahieren.</li>
+<li><strong>Denken Sie an rechnerische Skalierungsgrenzen (Big O):</strong> Erwähnen Sie bei der Verarbeitung von Datensätzen oder der Strukturierung algorithmischer Listen die Grenzen des räumlichen Speicherbedarfs ($O(1)$-Speicherplatzoptimierung über <a href="https://wiki.python.org/moin/Generators">Generatoren</a>) und die Laufzeitgrenzen der Ausführung ($O(1)$-Mapping vs. schwere Schleifen).</li>
+<li><strong>Kontrasttechnologien und -tools automatisch:</strong> Wenn Sie zeigen, dass Sie Branchen-Upgrades verstehen, wird Ihre Sicht als leitender Entwickler sofort bestätigt. Treffen Sie Ihre Entscheidungen stets mit strategischem Bewusstsein:</li>
+<li><em>„Obwohl ich hier „unittest“ verwendet habe, bevorzuge ich in einer schnelllebigen Produktionsumgebung <a href="https://docs.pytest.org/">pytest</a>, um das Aufblähen von Boilerplates zu reduzieren.“</em></li>
+<li><em>„Während <a href="https://pandas.pydata.org/docs/">Pandas</a> diese Größenordnung perfekt bewältigt, wechsle ich für große Datensätze zu <a href="https://pola.rs/">Polars</a>, um darunter die Multithread-Rust-Ausführungs-Engines zu nutzen.“</em></li>
+<li><em>„Während <a href="https://flask.palletsprojects.com/">Flask</a> hervorragend für schnelle Dienste geeignet ist, wähle ich <a href="https://fastapi.tiangolo.com/">FastAPI</a>, wenn ich moderne, leistungskritische asynchrone REST-APIs erstelle.“</em></li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Zurück zum Seitenanfang
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.expand", "content.code.copy", "navigation.top", "search.suggest", "search.highlight", "search.share"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "In Zwischenablage kopiert", "clipboard.copy": "In Zwischenablage kopieren", "search.result.more.one": "1 weiteres Suchergebnis auf dieser Seite", "search.result.more.other": "# weitere Suchergebnisse auf dieser Seite", "search.result.none": "Keine Suchergebnisse", "search.result.one": "1 Suchergebnis", "search.result.other": "# Suchergebnisse", "search.result.placeholder": "Suchbegriff eingeben", "search.result.term.missing": "Es fehlt", "select.version": "Version ausw\u00e4hlen"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>

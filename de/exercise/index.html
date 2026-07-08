@@ -1,0 +1,3102 @@
+
+<!doctype html>
+<html lang="de" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="A comprehensive guide to Python development.">
+      
+      
+        <meta name="author" content="Marwa Abubaker">
+      
+      
+        <link rel="canonical" href="https://5marvv.github.io/Python/de/exercise/">
+      
+      
+        <link rel="prev" href="../interviews/">
+      
+      
+        <link rel="next" href="../cheatsheet/">
+      
+      
+        
+          <link rel="alternate" href="../../exercise/" hreflang="en">
+        
+          <link rel="alternate" href="./" hreflang="de">
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>Übungen - Python Entwickler Handbuch</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="white" data-md-color-accent="grey">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#python-grundlagen-und-code-herausforderungen" class="md-skip">
+          Zum Inhalt
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Kopfzeile">
+    <a href="../" title="Python Entwickler Handbuch" class="md-header__button md-logo" aria-label="Python Entwickler Handbuch" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Python Entwickler Handbuch
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Übungen
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="white" data-md-color-accent="grey"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="grey"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+      <div class="md-header__option">
+  <div class="md-select">
+    
+    <button class="md-header__button md-icon" aria-label="Sprache wechseln">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.5 17.5 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17C11.5 7.92 10.44 9.75 9 11.35 8.07 10.32 7.3 9.19 6.69 8h-2c.73 1.63 1.73 3.17 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2zm-2.62 7 1.62-4.33L19.12 17z"/></svg>
+    </button>
+    <div class="md-select__inner">
+      <ul class="md-select__list">
+        
+          <li class="md-select__item">
+            <a href="../../exercise/" hreflang="en" class="md-select__link">
+              English
+            </a>
+          </li>
+        
+          <li class="md-select__item">
+            <a href="./" hreflang="de" class="md-select__link">
+              German
+            </a>
+          </li>
+        
+      </ul>
+    </div>
+  </div>
+</div>
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Suche" placeholder="Suche" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Suche">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Teilen" aria-label="Teilen" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Zurücksetzen" aria-label="Zurücksetzen" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Suche wird initialisiert
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/5marvv/Python" title="Zum Repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    5marvv/Python Developer Handbook
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../" title="Python Entwickler Handbuch" class="md-nav__button md-logo" aria-label="Python Entwickler Handbuch" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Python Entwickler Handbuch
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/5marvv/Python" title="Zum Repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    5marvv/Python Developer Handbook
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Willkommen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Erste Schritte
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Erste Schritte
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Umgebung einrichten
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Python-Grundlagen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Python-Grundlagen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_1" id="__nav_3_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Datentypen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Datentypen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../math/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mathematische Operationen & Funktionen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../variables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Variablen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../strings/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Strings & Indizierung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../boolean/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Booleascher Typ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../none/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    None-Typ & Andere
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Datenstrukturen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Datenstrukturen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lists/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Listen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tuples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tuples (Tupel)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../dictionary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dictionaries (Wörterbücher)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sets/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sets (Mengen)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Programmiergrundlagen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Programmiergrundlagen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4_1" >
+        
+          
+          <label class="md-nav__link" for="__nav_4_1" id="__nav_4_1_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kontrollfluss & Logik
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_4_1_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4_1">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Kontrollfluss & Logik
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../conditional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bedingte Logik
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../loops/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Schleifen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funktionen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../scope/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gültigkeitsbereich & Schlüsselwörter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../oop/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Objektorientierte Programmierung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../functional/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Funktionale Programmierung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fortgeschrittene Python-Themen
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Fortgeschrittene Python-Themen
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../decorators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dekoratoren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../generators/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generatoren
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../modules/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Module & Pakete
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Entwicklungswerkzeuge
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Entwicklungswerkzeuge
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../error_handling/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fehlerbehandlung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../debugging/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Fehlerbehebung (Debugging)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../file_io/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Datei-Ein-/Ausgabe (I/O)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../regex/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reguläre Ausdrücke
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testing
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technische Architektur
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Technische Architektur
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Technical_Architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Technisches Verzeichnis
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Module_Directory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Kern-Utility-Mapping
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Web_Development/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Webentwicklung & APIs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Data_Scraping/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Web-Scraping-Pipelines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Image_Processing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bildverarbeitung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../File_Processing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Dokumentenautomatisierung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../UI_Automation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    UI- & Testautomatisierung
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Machine_Learning/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Data Science & Machine Learning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../Scripting_Bots/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bots & Scripting-Engines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Karriere & Portfolio
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Karriere & Portfolio
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../career/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Karriere
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../portfolio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Portfolio
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../interviews/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Interviews
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Übungen & Spickzettel
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Übungen & Spickzettel
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Übungen
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Übungen
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#community-herausforderungen-und-externe-ressourcen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Community-Herausforderungen und externe Ressourcen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ubungsportfolio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Übungsportfolio
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Übungsportfolio">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-typkonvertierung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1: TYPKONVERTIERUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-passwortprufung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2: PASSWORTPRÜFUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-logischer-operator" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3: LOGISCHER OPERATOR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-schwieriger-zahler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4: SCHWIERIGER ZÄHLER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-index-finder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5: INDEX-FINDER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-gui-ubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6: GUI-ÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-duplikate-finden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7: DUPLIKATE FINDEN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8-uberprufen-sie-das-fahreralter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8: ÜBERPRÜFEN SIE DAS FAHRERALTER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9-funktionsubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9: FUNKTIONSÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10-uberall-katzen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10: ÜBERALL KATZEN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-vererbungsubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11: Vererbungsübung
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-liste-erweitern" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12: LISTE ERWEITERN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-funktionale-programmierubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13: FUNKTIONALE PROGRAMMIERÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-lambda-ubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14: Lambda-ÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15-verstehensubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15: VERSTEHENSÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#16-dekoratorubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16: DEKORATORÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#17-ubung-zur-fehlerbehandlung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17: ÜBUNG ZUR FEHLERBEHANDLUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#18-fibonacci-ubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18: FIBONACCI-ÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#19-erraten-sie-eine-zahl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19: ERraten Sie eine Zahl
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#20-ubersetzer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20: ÜBERSETZER
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../cheatsheet/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Spickzettel
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../tricks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Eigenheiten & Tricks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../miniprojects/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Mini Projekte
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Inhaltsverzeichnis">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Inhaltsverzeichnis
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#community-herausforderungen-und-externe-ressourcen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Community-Herausforderungen und externe Ressourcen
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ubungsportfolio" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Übungsportfolio
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Übungsportfolio">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#1-typkonvertierung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1: TYPKONVERTIERUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#2-passwortprufung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2: PASSWORTPRÜFUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#3-logischer-operator" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3: LOGISCHER OPERATOR
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#4-schwieriger-zahler" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4: SCHWIERIGER ZÄHLER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#5-index-finder" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5: INDEX-FINDER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#6-gui-ubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6: GUI-ÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#7-duplikate-finden" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7: DUPLIKATE FINDEN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#8-uberprufen-sie-das-fahreralter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8: ÜBERPRÜFEN SIE DAS FAHRERALTER
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#9-funktionsubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9: FUNKTIONSÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#10-uberall-katzen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10: ÜBERALL KATZEN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#11-vererbungsubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11: Vererbungsübung
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#12-liste-erweitern" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        12: LISTE ERWEITERN
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#13-funktionale-programmierubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        13: FUNKTIONALE PROGRAMMIERÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#14-lambda-ubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        14: Lambda-ÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#15-verstehensubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        15: VERSTEHENSÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#16-dekoratorubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        16: DEKORATORÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#17-ubung-zur-fehlerbehandlung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        17: ÜBUNG ZUR FEHLERBEHANDLUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#18-fibonacci-ubung" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        18: FIBONACCI-ÜBUNG
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#19-erraten-sie-eine-zahl" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        19: ERraten Sie eine Zahl
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#20-ubersetzer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        20: ÜBERSETZER
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="python-grundlagen-und-code-herausforderungen">Python-Grundlagen und Code-Herausforderungen</h1>
+<p>Willkommen zum praktischen Übungsarbeitsbuch. Dieser Abschnitt enthält realistische Probleme, mit denen Sie Ihr grundlegendes algorithmisches Denken, Ihre Optimierungsstrategien und Ihre technischen Arbeitsabläufe testen können. </p>
+<hr />
+<h2 id="community-herausforderungen-und-externe-ressourcen">Community-Herausforderungen und externe Ressourcen</h2>
+<p>Um Ihre Übungsroutine über dieses Modulverzeichnis hinaus zu erweitern, erkunden Sie dieses kuratierte Repository mit strukturierten täglichen Programmiersprints:</p>
+<ul>
+<li><strong>Externe Sprints:</strong> <a href="https://github.com/darkprinx/break-the-ice-with-python/blob/ef063a169cfa7e91056ae95e34ec64354d14d2d6/Status/Day%201.md">Break the Ice with Python</a> – Externes tägliches Referenz-Repo für grundlegende Programmierübungen.</li>
+</ul>
+<hr />
+<h2 id="ubungsportfolio">Übungsportfolio</h2>
+<h3 id="1-typkonvertierung">1: TYPKONVERTIERUNG</h3>
+<p><strong>Frage:</strong> Erstellen Sie ein Laufzeitkonsolenprogramm, das zur Eingabe eines Geburtsjahres auffordert, es in eine Ganzzahl umwandelt, das Alter basierend auf dem Jahr 2025 berechnet und es ausgibt.</p>
+<p><strong>Hinweis:</strong> Der Text von input() ist standardmäßig ein String (str). Sie müssen es in eine Ganzzahl umwandeln, um Berechnungen durchzuführen.</p>
+<p><strong>Konzept:</strong> Variablen und mathematische Operationen</p>
+<pre><code class="language-Python">birth_year = input(&quot;Enter your birth year: &quot;)
+age = 2025 - int(birth_year)
+
+print (f'your age is: {age}')
+</code></pre>
+<h3 id="2-passwortprufung">2: PASSWORTPRÜFUNG</h3>
+<p><strong>Frage:</strong> Erfassen Sie einen Benutzernamen und ein Passwort, berechnen Sie die Passwortlänge, maskieren Sie es mit Sternchen (*) und drucken Sie eine Bestätigungsnachricht aus.</p>
+<p><strong>Hinweis:</strong> Multiplizieren Sie ein Zeichenfolgenzeichen mit einer Ganzzahl (z. B. „*“ * 5), um es zu wiederholen. Verwenden Sie len() für die Länge.</p>
+<p><strong>Konzept:</strong> Strings &amp; Indizierung &amp; Variablen</p>
+<pre><code class="language-Python">username = input (&quot;Enter your Username&quot;)
+password = input (&quot;Enter your password&quot;)
+password_length = len(password)
+hidden_password = password_length * '*'
+
+print(f&quot;Hey {username}, your password {hidden_password} is {password_length} letter long&quot;)
+</code></pre>
+<h3 id="3-logischer-operator">3: LOGISCHER OPERATOR</h3>
+<p><strong>Frage:</strong> Werten Sie die booleschen Flags is_magician und is_expert aus, um abhängig von ihrer Fähigkeitskombination unterschiedliche Nachrichten zu drucken.</p>
+<p><strong>Hinweis:</strong> Kombinieren Sie logische Prüfungen mit und zusammen mit not für negative Zustandsauswertungen.</p>
+<p><strong>Konzept:</strong> Boolescher Typ und bedingte Logik</p>
+<pre><code class="language-Python">is_magician = True
+is_expert = False
+
+if is_magician and is_expert:
+    print('you are a master magician')
+elif is_magician and not is_expert:
+    print('at least you\'re getting there')
+elif not is_magician:
+    print('you need magic powers')
+</code></pre>
+<h3 id="4-schwieriger-zahler">4: SCHWIERIGER ZÄHLER</h3>
+<p><strong>Frage:</strong> Berechnen Sie die kumulative Gesamtsumme der Zahlen von 1 bis 10 innerhalb einer Sequenz, ohne die Zwischenschritte auszugeben.</p>
+<p><strong>Hinweis:</strong> Lassen Sie Ihre endgültige Druckanweisung vollständig außerhalb der Schleife eingerückt, um eine Iterationsprotokollierung zu vermeiden.</p>
+<p><strong>Konzept:</strong> Schleifen und Listen</p>
+<pre><code class="language-Python">myList = [1,2,3,4,5,6,7,8,9,10]
+counter = 0                         #we need varible on the outside of loop
+
+for i in myList:
+    counter = counter + i
+print(counter)                      #the print indentation to be outside of the loop to avoid iteration
+</code></pre>
+<h3 id="5-index-finder">5: INDEX-FINDER</h3>
+<p><strong>Frage:</strong> Erzeugen Sie einen Bereich bis 100, scannen Sie die Sequenz und drucken Sie den genauen Listenindex aus, wenn der Wert 50 erreicht.</p>
+<p><strong>Hinweis:</strong> Die integrierte Funktion enumerate() generiert neben Schleifenelementen automatisch sequentielle Tracker-Schlüssel.</p>
+<p><strong>Konzept:</strong> Schleifen und Listen</p>
+<pre><code class="language-Python">for i,char in enumerate (list(range(100))):
+    if char == 50:
+        print (f'index of 50 is : {i}')
+</code></pre>
+<h3 id="6-gui-ubung">6: GUI-ÜBUNG</h3>
+<p><strong>Frage:</strong> Schleife über eine verschachtelte mehrdimensionale Binärmatrix, um Sternchen (*) für echte Einträge und Leerzeichen für falsche Einträge auszugeben.</p>
+<p><strong>Hinweis:</strong> Legen Sie das Schlüsselwortargument end='' in Ihrer print-Anweisung fest, um automatische Zeilenumbrüche zu verhindern.</p>
+<p><strong>Konzept:</strong> Schleifen und Funktionen</p>
+<pre><code class="language-Python">picture = [
+    [0,0,0,1,0,0,0],
+    [0,0,1,1,1,0,0],
+    [0,1,1,1,1,1,0],
+    [1,1,1,1,1,1,1],
+    [0,0,0,1,0,0,0],
+    [0,0,0,1,0,0,0]
+]
+
+# Generates a Christmas tree
+
+def show_tree():
+    for row in picture:                #for loop, item, variable
+        for pixel in row:              #nesting, item of item(pixels in row)
+            if pixel:                  #conditional logic, item &amp; logical operator(pixel == 1) or just pixel because we don't need 1(its a truthy value)
+                print('*', end='')     #Default behavior: newline after each print, using end=''empty string
+            else:
+                print(' ', end='')
+        print('')                      #need new line after every list
+
+show_tree()
+</code></pre>
+<h3 id="7-duplikate-finden">7: DUPLIKATE FINDEN</h3>
+<p><strong>Frage:</strong> Extrahieren und isolieren Sie sich wiederholende doppelte Zeichen aus einer Rohliste in ein sauberes Validierungsarray ohne Wiederholung.</p>
+<p><strong>Hinweis:</strong> Verfolgen Sie Vorkommen mit .count() und verwenden Sie eine nicht bedingte Prüfung, um Duplikate zu vermeiden.</p>
+<p><strong>Konzept:</strong> Listen und bedingte Logik</p>
+<pre><code class="language-Python">some_list = ['a', 'b', 'c', 'd', 'b', 'm', 'n', 'n']
+
+duplicates = []
+
+for char in some_list:
+    if some_list.count(char) &gt; 1:
+        if char not in duplicates:          #avoids repeatability
+            duplicates.append(char)
+                                            #for loop, .count() &amp; .append(), if, in &amp; not
+print(duplicates)
+</code></pre>
+<h3 id="8-uberprufen-sie-das-fahreralter">8: ÜBERPRÜFEN SIE DAS FAHRERALTER</h3>
+<p><strong>Frage:</strong> Schreiben Sie eine Engine, die eine optionale Altersvariable auswertet, um unterschiedliche Fahrerberechtigungsprofile über drei Gates hinweg zu drucken.</p>
+<p><strong>Hinweis:</strong> Konfigurieren Sie einen sicheren Fallback-Wert (z. B. Alter = 0) direkt in Ihren Funktionsargumentdefinitionen.</p>
+<p><strong>Konzept:</strong> Funktionen und bedingte Logik</p>
+<pre><code class="language-Python">def checkDriverAge(age = 0):
+    if int(age) &lt; 18:
+        print(&quot;Sorry, you are too young to drive this car. Powering off&quot;)
+    elif int(age) &gt; 18:
+        print(&quot;Powering On. Enjoy the ride!&quot;)
+    elif int(age) == 18:
+        print(&quot;Congratulations on your first year of driving. Enjoy the ride!&quot;)
+
+checkDriverAge()
+</code></pre>
+<h3 id="9-funktionsubung">9: FUNKTIONSÜBUNG</h3>
+<p><strong>Frage:</strong> Erstellen Sie eine Funktion, die ungerade Ziffern aus einem Listenparameter löscht, die geraden Elemente extrahiert und die höchste gerade Zielzahl zurückgibt.  </p>
+<p><strong>Hinweis:</strong> Verwenden Sie das Modulo-Parameterelement % 2 == 0, um Geraden zu ermitteln, und schließen Sie dann Ihr Endergebnis in max() ein.  </p>
+<p><strong>Konzept:</strong> Funktionen und mathematische Operationen</p>
+<pre><code class="language-Python">def highest_even(li):
+    evens = []
+    for item in li:
+        if item % 2 == 0:
+            evens.append(item)
+    return max(evens)
+
+print(highest_even([1,2,3,4,5,11,21,10]))
+</code></pre>
+<h3 id="10-uberall-katzen">10: ÜBERALL KATZEN</h3>
+<p><strong>Frage:</strong> Richten Sie einen dynamischen Basis-Blueprint zur Verfolgung von Katzenprofilen ein, instanziieren Sie drei Objekte und verwenden Sie ein funktionales Dienstprogramm, um das Top-Alter zu extrahieren.</p>
+<p><strong>Hinweis:</strong> Mit der Syntax *args kann eine Funktion eine variable Anzahl von Positionsargumenten sauber als iterierbare Liste verarbeiten.</p>
+<p><strong>Konzept:</strong> Objektorientierte Programmierung</p>
+<pre><code class="language-Python">class Cat:
+    species = 'mammal'
+
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+
+cat1 = Cat('whisker', 10)
+cat2 = Cat('kitty', 3)
+cat3 = Cat('jewels', 6)
+
+
+def oldest_cat(*args):
+    return max(args)
+
+
+print(
+    f'The oldest cat is {oldest_cat(cat1.age, cat2.age, cat3.age)} years old')
+</code></pre>
+<h3 id="11-vererbungsubung">11: Vererbungsübung</h3>
+<p><strong>Frage:</strong> Entwerfen Sie ein architektonisches Basisklassenlayout und Unterklassen, die polymorph identische Tracking-Verhaltensweisen ausführen.</p>
+<p><strong>Hinweis:</strong> Übergeben Sie untergeordnete Objekte innerhalb struktureller Tracking-Arrays, um benutzerdefinierte überschriebene Konfigurationen sauber auszuführen.</p>
+<p><strong>Konzept:</strong> Objektorientierte Programmierung</p>
+<pre><code class="language-Python">class Pets():
+    animals = []
+    def __init__(self, animals):
+        self.animals = animals
+
+    def walk(self):
+        for animal in self.animals:
+            print(animal.walk())
+
+class Cat():
+
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def walk(self):
+        return f'{self.name} is just walking around'
+
+class Simon(Cat):
+    def sing(self, sounds):
+        return f'{sounds}'
+
+class Sally(Cat):
+    def sing(self, sounds):
+        return f'{sounds}'
+
+#1 Add another Cat
+
+class Jerry(Cat):
+    def sing(self, sounds):
+        return f'{sounds}'
+
+my_cats = [Simon('Simon', 5), Sally('Sally', 3), Jerry('Jerry', 4)]
+
+my_pets = Pets(my_cats)
+
+my_pets.walk()
+</code></pre>
+<h3 id="12-liste-erweitern">12: LISTE ERWEITERN</h3>
+<p><strong>Frage:</strong> Erbt vom nativen integrierten Listenprimitiv, überschreibt jedoch dessen Eigenschaft zur Berechnung der magischen Dunder-Länge, um 1000 zurückzugeben.  </p>
+<p><strong>Hinweis:</strong> Durch die Unterklassifizierung von Grundelementen wie der Liste bleiben Kernverhalten wie .append() erhalten und gleichzeitig gezielte Dunder-Überschreibungen möglich.  </p>
+<p><strong>Konzept:</strong> Objektorientierte Programmierung und Listen</p>
+<pre><code class="language-Python">class SuperList(list):          #inheriting from built-in with parameter list
+    def __len__(self):
+        return 1000
+
+
+super_list1 = SuperList()
+
+print(len(super_list1))
+super_list1.append(5)
+print(super_list1[0])
+
+print(issubclass(SuperList, list))
+</code></pre>
+<h3 id="13-funktionale-programmierubung">13: FUNKTIONALE PROGRAMMIERÜBUNG</h3>
+<p><strong>Frage:</strong> Führen Sie Datenpipelines aus, indem Sie funktionale Methoden anwenden, um Arrays per Karte zu verändern, Paare per Zip zu sequenzieren und Daten mit Filter einzuschränken.</p>
+<p><strong>Hinweis:</strong> Reine Funktionsschritte verändern Sammlungen nicht direkt; Wrapping-Ausgaben in typexplizite Factorys wie list().</p>
+<p><strong>Konzept:</strong> Funktionale Programmierung</p>
+<pre><code class="language-Python">from functools import reduce
+
+my_pets = ['sisi', 'bibi', 'titi', 'carla']
+
+def capitalize (char):
+    return char.upper()
+
+print(list(map(capitalize, my_pets)))
+
+
+my_strings = ['a', 'b', 'c', 'd', 'e']
+my_numbers = [5,4,3,2,1]
+
+print(tuple(zip(sorted(my_numbers), my_strings)))
+
+
+scores = [73, 20, 65, 19, 76, 100, 88]
+
+def greater_50(num):
+    return num &gt;= 50
+
+print(list(filter(greater_50, scores)))
+
+
+def accumulator(acc, item):
+    return acc + item
+
+print(reduce(accumulator, (my_numbers + scores)))
+</code></pre>
+<h3 id="14-lambda-ubung">14: Lambda-ÜBUNG</h3>
+<p><strong>Frage</strong>: Erstellen Sie anonyme mathematische Transformationsformeln und führen Sie benutzerdefinierte Sortierpfade für Tupellisten unter Verwendung spezifischer sekundärer Indexschlüssel aus.</p>
+<p><strong>Hinweis:</strong> Geben Sie in Ihrem Schlüsselwortparameter .sort(key=...) eine Lambda-Skriptdefinition an, die auf Zielzuordnungskoordinaten verweist.</p>
+<p><strong>Konzept:</strong> Funktionale Programmierung und Tupel</p>
+<pre><code class="language-Python">my_list = [5,4,3]
+
+print(list(map(lambda i: i ** 2, my_list)))
+
+# List sorting
+
+a = [(0,2), (4,3), (9,9), (10,-1)]
+
+a.sort(key= lambda x: x[1])   #sorts according to second item in tuple
+print(a)
+</code></pre>
+<h3 id="15-verstehensubung">15: VERSTEHENSÜBUNG</h3>
+<p><strong>Frage:</strong> Refaktorieren Sie mehrzeilige Schleifen mithilfe von Listenverständnissen und Set-Castings, um doppelte Elemente in einem optimierten Betriebsschritt zu bereinigen.</p>
+<p><strong>Hinweis:</strong> Verschachteln Sie die Array-Prüfungen Ihrer Sammlung direkt innerhalb der Listenverfolgungsgrenzen [x für x in li if ...].</p>
+<p><strong>Konzept:</strong> Funktionale Programmierung und Mengen</p>
+<pre><code class="language-Python">some_list = ['a', 'b', 'c', 'd', 'b', 'm', 'n', 'n']
+
+duplicates = list(set([x for x in some_list if some_list.count(x) &gt; 1]))
+
+print(duplicates)
+</code></pre>
+<h3 id="16-dekoratorubung">16: DEKORATORÜBUNG</h3>
+<p><strong>Frage:</strong> Entwickeln Sie ein Dekoratormuster für Funktionen höherer Ordnung mit dem Namen @authenticated, das Benutzerprofilaufrufe abfängt, um Tracking-Eigenschaften zu validieren.</p>
+<p><strong>Hinweis:</strong> Die Decorator-Wrapper-Ebene nimmt funktionale Argumente entgegen und prüft Indizes, bevor sie innere Ziele auslöst.</p>
+<p><strong>Konzept:</strong> Dekorateure</p>
+<pre><code class="language-Python">user1 = {
+    'name': 'Sorna',
+    'valid': True 
+}
+
+def authenticated(fn):
+    def wrapper(*args, **kwargs):
+        if args[0]['valid']== True:        #== True is not needed because it checks for truthy value
+            return fn(*args, **kwargs)
+        else:
+            return print('invalid user')
+    return wrapper
+
+@authenticated
+def message_friends(user):
+    print('message has been sent')
+
+message_friends(user1)
+</code></pre>
+<h3 id="17-ubung-zur-fehlerbehandlung">17: ÜBUNG ZUR FEHLERBEHANDLUNG</h3>
+<p><strong>Frage:</strong> Erzwingen Sie defensive Eingabepipelines innerhalb unendlicher Eingabesequenzen, die Berechnungs- und Strukturtypfehler ordnungsgemäß behandeln.</p>
+<p><strong>Hinweis:</strong> Verwenden Sie explizite Ausnahmeparameter wie „except ValueError:“ und führen Sie Teardown-Zustände mit „finally:“ aus.</p>
+<p><strong>Konzept:</strong> Fehlerbehandlung</p>
+<pre><code class="language-Python">while True:
+    try:                   
+        age = int(input('Enter your age:' ))
+        10/age
+    except ValueError:      
+        print('please enter a valid number')
+        #continue          #continue, if value error occurs. the code starts over 
+    except ZeroDivisionError:
+        print('Enter value more than Zero')
+        break               #breaks from the loop, does'nt print the actual age
+    else:                  
+        print('thank you')
+        #break               #breaks out of the loop 
+    finally:
+        print('ok, I am finally done')
+
+    print('can you hear me?')   #it does'nt get printed until the break statement is present
+</code></pre>
+<h3 id="18-fibonacci-ubung">18: FIBONACCI-ÜBUNG</h3>
+<p><strong>Frage:</strong> Konstruieren Sie zwei numerische Progressionsrechner, die Sequenzgenerierungsmetriken über Listenarrays im Vergleich zu verzögert ausgewerteten Generatoren verfolgen.</p>
+<p><strong>Hinweis:</strong> Generatoren setzen die yield-Anweisung ein, um Elemente zurückzugeben, die Echtzeitzustände nacheinander verfolgen, anstatt Werte in RAM-Blöcken zu speichern.</p>
+<p><strong>Konzept:</strong> Generatoren</p>
+<pre><code class="language-Python"># generators keeps the value in same location and just prints it out instead of saving in the memory
+def fib_gen(num):
+    a = 0
+    b = 1
+    for item in range(num):
+        yield a
+        temp = a
+        a = b 
+        b = temp + a
+
+for i in fib_gen(20):
+    print(i)
+
+# list keep every value in different locations
+def fib_list(num):
+    a = 0
+    b = 1
+    list = []
+    for item in range(num):
+        list.append(a)
+        temp = a
+        a = b 
+        b = temp + a
+        return list
+
+print(fib_list(20))
+</code></pre>
+<h3 id="19-erraten-sie-eine-zahl">19: ERraten Sie eine Zahl</h3>
+<p><strong>Frage:</strong> Codieren Sie eine interaktive Gaming-Schnittstelle, indem Sie ganzzahlige Kriteriengrenzen auswählen, Eingaben für die Schleifenanalyse auffordern und vor Abstürzen bei der Eingabe schützen.</p>
+<p><strong>Hinweis:</strong> Nutzen Sie Standard-Try/Except-Konstrukte über Ihre Konvertierungsebenen, um ungültige Syntaxanomalien sauber abzufangen.</p>
+<p><strong>Konzept:</strong> Module &amp; Pakete &amp; Fehlerbehandlung</p>
+<pre><code class="language-Python">import random
+
+print('GUESS A NUMBER')
+x = random.randint(1, 10)
+
+# if argv[1] and argv[2]:
+#     x = randint(int(argv[1]), int(argv[2]))
+# else:
+print(x)
+
+while True:
+    try:
+        guess = int(input('enter a numbers 1-10: '))
+        if guess is x:
+            print('You are a genius')
+            break
+    except ValueError:
+        print('you did something wrong')
+        continue
+</code></pre>
+<h3 id="20-ubersetzer">20: ÜBERSETZER</h3>
+<p><strong>Frage:</strong> Erstellen Sie einen Automatisierungsschritt, der Terminalbefehle verwendet, um Abhängigkeiten herunterzuladen, Dateiströme zu analysieren und Übersetzungen zu protokollieren.</p>
+<p><strong>Hinweis:</strong> Stellen Sie Systempfade sicher umgeben von open(...)-Mustern bereit, um Automatisierungsregeln zum Öffnen/Schließen von Dateien nahtlos zu handhaben.</p>
+<p><strong>Konzept:</strong> Datei-I/O- und Entwicklungstools</p>
+<pre><code class="language-Python">import subprocess
+subprocess.check_call([__import__('sys').executable, '-m', 'pip', 'install', 'translate'])
+
+from translate import Translator
+
+translator = Translator(to_lang='ja')
+try:
+    with open(&quot;C:/Users/marwa/OneDrive/Desktop/test.txt&quot;, mode='r') as my_file:
+        text = my_file.read()
+        translation = translator.translate(text)
+        with open('./test-ja.txt', 'w') as my_file2:
+            my_file2.write(translation)
+except FileNotFoundError as err:
+    print('file not found')
+</code></pre>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Zurück zum Seitenanfang
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.expand", "content.code.copy", "navigation.top", "search.suggest", "search.highlight", "search.share"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "In Zwischenablage kopiert", "clipboard.copy": "In Zwischenablage kopieren", "search.result.more.one": "1 weiteres Suchergebnis auf dieser Seite", "search.result.more.other": "# weitere Suchergebnisse auf dieser Seite", "search.result.none": "Keine Suchergebnisse", "search.result.one": "1 Suchergebnis", "search.result.other": "# Suchergebnisse", "search.result.placeholder": "Suchbegriff eingeben", "search.result.term.missing": "Es fehlt", "select.version": "Version ausw\u00e4hlen"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
